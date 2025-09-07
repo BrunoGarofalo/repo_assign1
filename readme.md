@@ -22,3 +22,8 @@ git branch [branch-name] #create a new branch with provided name
 git checkout #get out of the current branch and check it out
 git merge [branch] #merge the branch history into the current one
 git log #show all commits in the current branch history
+
+##########LINUX
+#FILES & FOLDERS
+mkdir [folder name] #create new folder
+
