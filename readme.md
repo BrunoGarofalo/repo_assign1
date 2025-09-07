@@ -29,3 +29,14 @@ mkdir [folder name] #create new folder
 cd [folder name] #open folder
 rm [file name] #delete file
 
+urce file] [destination file] #copy content of source file to destination file
+mv [source file] destination file] #move file from source
+touch [file name] #create a new file
+cat [file name] #review file content
+vi [file name] #create or edit file
+#DIRECTORY NAVIGATION
+ls #list files in directory
+cd ~ #change directory to HOME
+cd .. #move up one directory level
+cd [path] #change location to a specific directory
+
