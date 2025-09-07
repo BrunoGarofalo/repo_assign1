@@ -12,4 +12,4 @@ git clone "url" #download repository locally from Github
 #STAGING AND STATUS CHECKS
 git status #shows the list of files that have been edited and are ready to be committed
 git add #commit a file
-
+git reset #remove a file from the commit queue without editing the file
