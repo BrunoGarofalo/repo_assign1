@@ -26,4 +26,5 @@ git log #show all commits in the current branch history
 ##########LINUX
 #FILES & FOLDERS
 mkdir [folder name] #create new folder
+cd [folder name] #open folder
 
