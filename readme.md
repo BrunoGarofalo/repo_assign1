@@ -18,4 +18,4 @@ git commit -m "decsription of changes" #commit the staged file with the provide 
 
 #BRANCHING AND MERGING
 git branch #list out all branches
-
+git branch [branch-name] #create a new branch with provided name
