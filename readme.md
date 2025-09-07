@@ -14,3 +14,4 @@ git status #shows the list of files that have been edited and are ready to be co
 git add #commit a file
 git reset #remove a file from the commit queue without editing the file
 git diff #shows the different of what has been changed but not staged
+git commit -m "decsription of changes" #commit the staged file with the provide message
