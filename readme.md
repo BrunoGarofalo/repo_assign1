@@ -13,3 +13,4 @@ git clone "url" #download repository locally from Github
 git status #shows the list of files that have been edited and are ready to be committed
 git add #commit a file
 git reset #remove a file from the commit queue without editing the file
+git diff #shows the different of what has been changed but not staged
