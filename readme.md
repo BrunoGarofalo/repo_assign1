@@ -7,6 +7,6 @@ git config --global user.email “valid-email” #to set up the email of the use
 
 #INITIALIZATION
 git init #to initialize Git locally
-
+git clone "url" #download repository locally from Github
 
 
