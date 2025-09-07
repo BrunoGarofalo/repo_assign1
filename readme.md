@@ -9,4 +9,8 @@ git config --global user.email “valid-email” #to set up the email of the use
 git init #to initialize Git locally
 git clone "url" #download repository locally from Github
 
+#STAGING AND STATUS CHECKS
+git status #shows the list of files that have been edited and are ready to be committed
+
+
 
