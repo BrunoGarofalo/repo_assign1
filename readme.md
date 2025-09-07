@@ -1,0 +1,9 @@
+#####################CHEAT SHEET ASIGNMENT 1 ###########################
+
+########### GIT
+#SETUP
+git config --global user.name “firstname lastname” #to set up first and last name
+git config --global user.email “valid-email” #to set up the email of the user pushing the change
+
+
+
