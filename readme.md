@@ -27,4 +27,5 @@ git log #show all commits in the current branch history
 #FILES & FOLDERS
 mkdir [folder name] #create new folder
 cd [folder name] #open folder
+rm [file name] #delete file
 
