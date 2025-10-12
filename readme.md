@@ -1,42 +1,52 @@
-#####################CHEAT SHEET ASIGNMENT 1 ###########################
+A quick reference guide for using **Git** and **Linux** commands.
 
-########### GIT
-#SETUP
-git config --global user.name “firstname lastname” #to set up first and last name
-git config --global user.email “valid-email” #to set up the email of the user pushing the change
+---
 
-#INITIALIZATION
-git init #to initialize Git locally
-git clone "url" #download repository locally from Github
+## 🧩 GIT
 
-#STAGING AND STATUS CHECKS
-git status #shows the list of files that have been edited and are ready to be committed
-git add #commit a file
-git reset #remove a file from the commit queue without editing the file
-git diff #shows the different of what has been changed but not staged
-git commit -m "decsription of changes" #commit the staged file with the provide message
+### ⚙️ Setup
 
-#BRANCHING AND MERGING
-git branch #list out all branches
-git branch [branch-name] #create a new branch with provided name
-git checkout #get out of the current branch and check it out
-git merge [branch] #merge the branch history into the current one
-git log #show all commits in the current branch history
-
-##########LINUX
-#FILES & FOLDERS
-mkdir [folder name] #create new folder
-cd [folder name] #open folder
-rm [file name] #delete file
-
-urce file] [destination file] #copy content of source file to destination file
-mv [source file] destination file] #move file from source
-touch [file name] #create a new file
-cat [file name] #review file content
-vi [file name] #create or edit file
-#DIRECTORY NAVIGATION
-ls #list files in directory
-cd ~ #change directory to HOME
-cd .. #move up one directory level
-cd [path] #change location to a specific directory
+```bash
+git config --global user.name "firstname lastname"   # Set up your Git username  
+git config --global user.email "valid-email@example.com"   # Set up your Git email
+🏁 Initialization
+bash
+Copy code
+git init                     # Initialize a local Git repository  
+git clone "url"               # Clone a repository from GitHub
+📦 Staging and Status Checks
+bash
+Copy code
+git status                    # Show files that have been edited and staged  
+git add [file]                # Stage a file for commit  
+git reset [file]              # Unstage a file (remove from commit queue)  
+git diff                      # Show unstaged changes  
+git commit -m "description"   # Commit staged files with a message
+🌿 Branching and Merging
+bash
+Copy code
+git branch                    # List all branches  
+git branch [branch-name]      # Create a new branch  
+git checkout [branch-name]    # Switch to another branch  
+git merge [branch-name]       # Merge another branch into the current one  
+git log                       # Show all commits in the branch history
+🐧 LINUX
+📁 Files & Folders
+bash
+Copy code
+mkdir [folder-name]               # Create a new folder  
+cd [folder-name]                  # Enter a folder  
+rm [file-name]                    # Delete a file  
+cp [source] [destination]         # Copy content of source file to destination file  
+mv [source] [destination]         # Move or rename a file  
+touch [file-name]                 # Create a new empty file  
+cat [file-name]                   # Display file content  
+vi [file-name]                    # Create or edit a file using Vim
+📂 Directory Navigation
+bash
+Copy code
+ls                               # List files in the current directory  
+cd ~                             # Go to the HOME directory  
+cd ..                            # Move up one directory level  
+cd [path]                        # Change location to a specific directory
 
